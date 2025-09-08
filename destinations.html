@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | StellarX</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: radial-gradient(circle at top, #0d1b2a, #000);
+      color: #fff; overflow-x: hidden;
+    }
+    header {
+      position: fixed; top: 0; left: 0; width: 100%;
+      background: rgba(0,0,0,0.7); backdrop-filter: blur(6px); z-index: 1000;
+    }
+    .nav { display: flex; justify-content: center; align-items: center; padding: 1rem; }
+    .nav-list { display: flex; list-style: none; gap: 2rem; }
+    .nav-list a {
+      text-decoration: none; color: #fff; font-weight: 600; transition: color 0.3s;
+    }
+    .nav-list a:hover { color: #00d4ff; }
+    .cta-link {
+      padding: 8px 16px; border: 2px solid #00d4ff; border-radius: 25px; transition: background 0.3s;
+    }
+    .cta-link:hover { background: #00d4ff; color: #000; }
+
+    /* Hero */
+    .hero {
+      min-height: 60vh;
+      background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+      display: flex; justify-content: center; align-items: center;
+      text-align: center; position: relative; margin-top: 70px;
+    }
+    .hero::after {
+      content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+    .hero h1 {
+      font-size: 3rem; z-index: 1; animation: fadeDown 1.5s ease-in-out;
+    }
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Destinations */
+    .destinations {
+      padding: 4rem 2rem; text-align: center; background: #0d1b2a;
+    }
+    .destinations h2 {
+      font-size: 2.5rem; margin-bottom: 1.5rem; color: #00d4ff;
+    }
+    .destinations p {
+      max-width: 800px; margin: 0 auto 3rem; color: #dbeafe; line-height: 1.8;
+    }
+    .dest-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem; max-width: 1200px; margin: 0 auto;
+    }
+    .dest-card {
+      background: rgba(255,255,255,0.05); border-radius: 15px;
+      overflow: hidden; transition: transform 0.3s; backdrop-filter: blur(6px);
+    }
+    .dest-card:hover { transform: translateY(-10px); }
+    .dest-card img { width: 100%; height: 200px; object-fit: cover; }
+    .dest-card .content { padding: 1.5rem; }
+    .dest-card h3 { margin-bottom: 0.8rem; color: #7d2ae8; }
+    .dest-card p { color: #dbeafe; font-size: 0.95rem; }
+
+    /* Footer */
+    .footer {
+      background: rgba(13,27,42,0.95); padding: 4rem 2rem 2rem; margin-top: auto;
+    }
+    .footer-content {
+      max-width: 1200px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem;
+    }
+    .footer-section h4 { color: #00d4ff; margin-bottom: 1.5rem; font-size: 1.2rem; }
+    .footer-section p, .footer-section a {
+      color: #dbeafe; text-decoration: none; line-height: 1.6;
+    }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 0.8rem; }
+    .footer-links a:hover { color: #00d4ff; transition: color 0.3s; }
+    .social-links { display: flex; gap: 1rem; margin-top: 1rem; }
+    .social-links a { color: #fff; font-size: 1.5rem; transition: color 0.3s; }
+    .social-links a:hover { color: #00d4ff; }
+    .footer-bottom {
+      text-align: center; margin-top: 3rem; padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1); color: #dbeafe;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="destinations.html" style="color:#00d4ff;">Destinations</a></li>
+        <li><a href="#">Technology</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#" class="cta-link">Reserve Seat</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Explore Our Destinations</h1>
+  </section>
+
+  <!-- Destinations Section -->
+  <section class="destinations">
+  <div class="container">
+    <h2 class="section-title">Choose Your Next Cosmic Adventure</h2>
+    <p class="section-description">
+      From lunar bases to Martian colonies, StellarX brings the wonders of the universe closer than ever. 
+      Each destination promises comfort, safety, and breathtaking views of the cosmos.
+    </p>
+    <div class="dest-grid">
+      <!-- Moon Base -->
+      <div class="dest-card">
+        <img src="Moon Base Alpha.png" alt="Moon Base">
+        <div class="content">
+          <h3>🌕 Moon Base Alpha</h3>
+          <p>Enjoy a week on the Moon with luxury domes, lunar rover tours, and Earthrise views.</p>
+        </div>
+      </div>
+      <!-- Mars Colony -->
+      <div class="dest-card">
+        <img src="Mars Colony One.png" alt="Mars Colony">
+        <div class="content">
+          <h3>🔴 Mars Colony One</h3>
+          <p>Be among the pioneers to walk the red sands, explore lava tubes, and visit bio-domes.</p>
+        </div>
+      </div>
+      <!-- Orbital Station -->
+      <div class="dest-card">
+        <img src="Orbital Luxury Station.jpeg" alt="Orbital Station">
+        <div class="content">
+          <h3>🛰 Orbital Luxury Station</h3>
+          <p>Float in zero gravity, dine with a view of Earth, and experience life among the stars.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>About StellarX</h4>
+        <p>StellarX is pioneering luxury space travel for all dreamers of the cosmos.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="#">Pricing</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Connect</h4>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 StellarX | All Rights Reserved</div>
+  </footer>
+
+</body>
+</html>
