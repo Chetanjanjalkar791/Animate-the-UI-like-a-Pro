@@ -12,14 +12,20 @@
   <header>
     <nav class="nav">
         <div class="logo">StellarX</div>
-      <ul class="nav-list">
-        <li><a href="#home">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="destinations.html">Destinations</a></li>
-        <li><a href="#tech">Technology</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#contact" class="cta-link">Reserve Seat</a></li>
-      </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="#tech">Technology</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact" class="cta-link">Reserve Seat</a></li>
+        </ul>
     </nav>
   </header>
 
@@ -72,7 +78,7 @@
           <li><a href="#pricing">Pricing</a></li>
         </ul>
       </div>
-
+ 
       <div class="footer-section">
         <h4>Contact Info</h4>
         <ul class="footer-links">
@@ -96,5 +102,26 @@
       <p>&copy; 2025 StellarX. All rights reserved.</p>
     </div>
   </footer>
+
+  <script src="animations.js"></script>
+  <script>
+    // Mobile menu functionality
+    const hamburger = document.querySelector('.hamburger');
+    const navList = document.querySelector('.nav-list');
+    const navLinks = document.querySelectorAll('.nav-list a');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navList.classList.toggle('active');
+    });
+
+    // Close mobile menu when a link is clicked
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navList.classList.remove('active');
+      });
+    });
+  </script>
 </body>
 </html>

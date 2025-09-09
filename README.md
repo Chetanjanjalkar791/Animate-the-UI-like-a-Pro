@@ -1,7 +1,5 @@
 # StellarX - Space Travel Website
-
 A responsive, modern website for a fictional space travel company called StellarX. This project showcases a multi-page website with animations and a sleek design.
-
 ## Pages
 
 - **Home Page**: Introduction to StellarX and its services
